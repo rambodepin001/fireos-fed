@@ -2,13 +2,13 @@
  "source": "Polymarket",
  "event": "Fed Decision in January?",
  "meetingEndUtc": "2027-01-28T04:59:00Z",
- "asOf": "2026-12-11T06:25:18+00:00",
+ "asOf": "2026-12-11T06:45:18+00:00",
  "cut": 1.5,
  "hold": 31.5,
  "hike": 67.65,
  "vix": 26.23,
  "vixTime": "2026-12-10",
- "us10y": 4.873,
- "us10yTime": "2026-12-11T01:25:00.000-0500",
+ "us10y": 4.877,
+ "us10yTime": "2026-12-11T01:45:02.000-0500",
  "us10yPrev": 4.929
 }
